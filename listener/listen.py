@@ -67,7 +67,7 @@ SILENT_INPUT_SECONDS = 300
 SILENT_INPUT_PEAK = 1e-4
 LEVEL_LOG_SECONDS = 3600
 SPOKEN_PREFIX = (
-    "(Said aloud to you in the kitchen; your reply will be read out by a speaker. "
+    "(Your owner said this aloud to you in the kitchen; your reply will be read out by a speaker. "
     "Answer in a few short spoken sentences with no markdown, lists, links or emoji.)\n\n"
 )
 DEFAULT_FILLER_PHRASES = [
